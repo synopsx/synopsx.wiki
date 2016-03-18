@@ -10,13 +10,13 @@
 
 ***
 
-Jump to: [Requisits](#requisites) – [Installing](#installing) – [Using](#using) - [Modifying](#modifying)
+Jump to: [Prerequisits](#Prerequisits) – [Installing](#installing) – [Using](#using) - [Modifying](#modifying)
 
 ## Prerequisits
 
-Synopsis requires **[BaseX > 8.0](http://basex.org/products/download/all-downloads/)**
+SynopsX requires **[BaseX > 8.0](http://basex.org/products/download/all-downloads/)**
 
-Since BaseX 8.0, Java 7 is required. We recommend using Java 8.
+Since BaseX 8.0, Java 7 is required. We recommend you to use Java 8.
 
 Open a terminal to check the Java JDK version with the following command: 
 
@@ -33,6 +33,10 @@ java --version
 
 ## Installing
 
+### Installing manually
+
+#### BaseX Installation
+
 - Install BaseX by downloading the latest ZIP Archive
 
 * <http://basex.org/products/download/all-downloads/>
@@ -40,20 +44,34 @@ java --version
 - Unzip the Archive
 - Check if BaseX run properly
 
-- Download the latest SynopsX version here :
+#### Saxon Installation
+
+- download from (choose the zipped directory, on top of the page): http://sourceforge.net/projects/saxon/files/
+- unzip the downloaded files
+- put the content (the .jar files) inside `basex/lib`
+
+#### SynopsX Installation
+
+- download the latest SynopsX version here :
 
 * <https://github.com/synopsx/synopsx/releases>
 
-
+- unzip synopsx-master.zip
+- rename synopsx-master to synopsx
+- move `synopsx` directory into `basex/webapp`
+- delete the restxq.xq file into `basex/webapp`
 
 ## Using
 
-SynopsX is directly available on localhost when you start BaseX http.
+SynopsX is directly available on localhost when you start BaseX in HTTP server.
 
+To start BaseX in HTTP server
 ```bash
-
+cd <path-to-basex>
+sh ./bin/basexhttp # run basex in http server
 ```
 
+In a browser, go to [localhost:8984/](localhost:8984/)
 
 ## Modifying
 
