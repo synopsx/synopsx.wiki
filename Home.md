@@ -2,7 +2,7 @@
 
 ## Resources
 
-- [Introduction]
+- [Introduction](introduction)
 - [SynopsX live (working examples)](/synopsx/synopsx/wiki/working-examples)
 - [Tutorials](/synopsx/synopsx/wiki/tutorials)
 - [SynopsX TEI functions](/synopsx/synopsx/wiki/tei-functions)
@@ -34,21 +34,19 @@ java --version
 
 ### BaseX Installation
 
-- Install BaseX by downloading the latest ZIP Archive
-* <http://basex.org/products/download/all-downloads/>
+- Install BaseX by downloading the latest ZIP Archive from <http://basex.org/products/download/all-downloads/>
 - Unzip the Archive
 - Run BaseX to check if it works properly
 
 #### Saxon Installation
 
-- download from (choose the zipped directory, on top of the page): http://sourceforge.net/projects/saxon/files/
+- download from (choose the zipped directory, on top of the page): <http://sourceforge.net/projects/saxon/files/>
 - unzip the downloaded files
 - put the content (the .jar files) inside `basex/lib`
 
 ### SynopsX Installation
 
-- clone or download the latest SynopsX version from here:
-* <https://github.com/synopsx/synopsx/releases>
+- clone or download the latest SynopsX version from <https://github.com/synopsx/synopsx/releases>
 - if you download the zip version, unzip `synopsx-master.zip` and rename `synopsx-master` to `synopsx`
 - move `synopsx` directory into `basex/webapp`
 - delete the restxq.xq file into `basex/webapp`
