@@ -15,7 +15,6 @@ Jump to: [Prerequisits](#Prerequisits) – [Installing](#installing) – [Using]
 ## Prerequisits
 
 SynopsX requires **[BaseX > 8.0](http://basex.org/products/download/all-downloads/)**
-
 Since BaseX 8.0, Java 7 is required. We recommend you to use Java 8.
 
 Open a terminal to check the Java JDK version with the following command: 
@@ -33,16 +32,12 @@ java --version
 
 ## Installing
 
-### Installing manually
-
-#### BaseX Installation
+### BaseX Installation
 
 - Install BaseX by downloading the latest ZIP Archive
-
 * <http://basex.org/products/download/all-downloads/>
-
 - Unzip the Archive
-- Check if BaseX run properly
+- Run BaseX to check if it works properly
 
 #### Saxon Installation
 
@@ -50,14 +45,11 @@ java --version
 - unzip the downloaded files
 - put the content (the .jar files) inside `basex/lib`
 
-#### SynopsX Installation
+### SynopsX Installation
 
-- download the latest SynopsX version here :
-
+- clone or download the latest SynopsX version from here:
 * <https://github.com/synopsx/synopsx/releases>
-
-- unzip synopsx-master.zip
-- rename synopsx-master to synopsx
+- if you download the zip version, unzip `synopsx-master.zip` and rename `synopsx-master` to `synopsx`
 - move `synopsx` directory into `basex/webapp`
 - delete the restxq.xq file into `basex/webapp`
 
