@@ -5,7 +5,7 @@
 - [Introduction](introduction)
 - [SynopsX live (working examples)](/synopsx/synopsx/wiki/working-examples)
 - [Tutorials](/synopsx/synopsx/wiki/tutorials)
-- [SynopsX TEI functions](/synopsx/synopsx/wiki/tei-functions)
+- [SynopsX Reference](/synopsx/synopsx/wiki/reference)
 - [Realase notes](/synopsx/synopsx/releases)
 
 ***
