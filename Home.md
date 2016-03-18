@@ -4,8 +4,8 @@
 
 - [Introduction](introduction)
 - [SynopsX live (working examples)](/synopsx/synopsx/wiki/working-examples)
-- [Tutorials](/synopsx/synopsx/wiki/tutorials)
-- [SynopsX Reference](/synopsx/synopsx/wiki/reference)
+- [Tutorials](/synopsx/synopsx/wiki/Tutorials)
+- [SynopsX Reference](/synopsx/synopsx/wiki/Synopsx-Reference)
 - [Realase notes](/synopsx/synopsx/releases)
 
 ***
