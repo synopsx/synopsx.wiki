@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **SynopsX Reference**
+> [Wiki](Home) ▸ **SynopsX-Reference**
 
 ## Model functions
 
