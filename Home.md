@@ -23,7 +23,7 @@ Open a terminal to check the Java JDK version with the following command:
 java --version
 ```
 
-### To install the last JDK from Oracle
+#### To install the last JDK from Oracle
 
 - To download the last JDK from the Oracle Page : http://www.objis.com/formation-java/tutoriel-java-installation-jdk.html. - Before downloading choose the appropriate version (system + processor: i.e. Mac OSX x64)
 - Go to you Downloads directory and double-click on the installation file: i.e.: jdk-8u60-macosx-x64.dmg or jdk-8u60-macosx-x64.exe
@@ -32,7 +32,7 @@ java --version
 
 ## Installing
 
-### BaseX Installation
+#### BaseX Installation
 
 - Install BaseX by downloading the latest ZIP Archive from <http://basex.org/products/download/all-downloads/>
 - Unzip the Archive
@@ -44,7 +44,7 @@ java --version
 - unzip the downloaded files
 - put the content (the .jar files) inside `basex/lib`
 
-### SynopsX Installation
+#### SynopsX Installation
 
 - clone or download the latest SynopsX version from <https://github.com/synopsx/synopsx/releases>
 - if you download the zip version, unzip `synopsx-master.zip` and rename `synopsx-master` to `synopsx`
