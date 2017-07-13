@@ -1,7 +1,7 @@
 > [Wiki](Home) ▸ **How to use**
 
 ## Working with the example projet
-- [Load your own data]()
+- [Load your own data](/synopsx/synopsx/wiki/basex_load_data)
 - [Change the template files]()
 - [Create a personalized model]()
 
