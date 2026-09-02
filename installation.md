@@ -1,5 +1,3 @@
-[[TOC]]
-
 ## Prerequisits
 
 SynopsX requires **[BaseX > 8.0](http://basex.org/products/download/all-downloads/)**
