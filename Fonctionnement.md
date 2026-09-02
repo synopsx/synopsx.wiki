@@ -10,5 +10,24 @@ Comme différents partenaires ont participé au développement, trois principes 
 
 Les sources du projet sont publiées sous GNU sur GitHub (<https://github.com/synopsx>).
 
+Voir les [exemples consultables en ligne](https://github.com/synopsx/synopsx/wiki/exemples/)
+
+## Utilisation d’une base de données XML
+
+Plusieurs approches ont été proposées pour publier des corpus TEI en ligne, mais aucune solution standard ne s’est imposée. Après avoir balisé une édition, la publication d’une édition numérique reste problématique pour nombre de projets en humanités numériques.
+
+Lorsque l’on envisage la publication de corpus XML en ligne, il est souvent nécessaire d’avoir recours à des technologies hétérogènes telles que SQL, PHP, JavaScrip et évidemment HTML et CSS.
+
+SynopsX utilise une pile technologique uniforme basée sur XML. Ce cadre de travail s’appuie notamment sur l’utilisation d’une base de données XML native libre et open source, [BaseX](https://basex.org). L’utilisation d’une base de données XML permet notamment de préserver les structures de données XML, de pouvoir travailler avec des spécifications de schémas, ainsi que de l’utilisation des technologies XML comme interface de manipulation de données (XPath, XQuery, etc.).
+
+Par rapport à un traitement des fichiers à plat, l’utilisation d’une base de données XML est souvent beaucoup plus efficiente pour des manipulations de données complexes grâce à l’indexation des structures de données XML.
+
+## Utilisation de RESTXQ
+
+
+
+
+
+
 
 
