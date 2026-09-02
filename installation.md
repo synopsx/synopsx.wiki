@@ -1,6 +1,4 @@
-***
-
-Jump to: [Prerequisits](#Prerequisits) – [Installing](#installing) – [Using](#using) - [Modifying](#modifying)
+[TOC]
 
 ## Prerequisits
 
