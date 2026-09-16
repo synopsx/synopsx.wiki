@@ -1,13 +1,15 @@
 ## Prerequisits
 
-SynopsX requires **[BaseX > 8.0](http://basex.org/products/download/all-downloads/)**
-Since BaseX 8.0, Java 7 is required. We recommend you to use Java 8.
+SynopsX requires **[BaseX > 12](http://basex.org/products/download/all-downloads/)**
+Since BaseX 12.0, Java 12 is required. We recommend you to use Java 12.
 
 Open a terminal to check the Java JDK version with the following command: 
 
 ```bash
 java --version
 ```
+
+To install the A
 
 #### To install the last JDK from Oracle
 

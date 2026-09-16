@@ -6,4 +6,6 @@ SynopsX s’est avérée une solution commode à déployer, flexible et facileme
 - [Juliette Drouet, *Lettres à Victor Hugo*](https://juliettedrouet.univ-rouen.fr)
 - [Skepsis](https://ahnenslyon.hypotheses.org/90)
 - [Marc Michel Rey](https://ahnenslyon.hypotheses.org/43)
+- [Édition de la correspondance de Matteo Ricci. Avarello,Vito, Vial, Fabienne, éd. Lyon, ENS de Lyon.](https://ricci.huma-num.fr)
+- [Montesquieu, Bibliothèque et éditions. Catherine Volpilhac-Auger, éd. Lyon, ENS de Lyon](https://montesquieu.huma-num.fr)
 - (@todo Liste en cours)
