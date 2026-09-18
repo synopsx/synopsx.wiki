@@ -1,6 +1,6 @@
 Welcome to the synopsx wiki!
 
-SynopsX is a lightweight framework whose goal is to easily publish and expose XML scholarly corpora. It's a full XQuery web application built with the native XML database BaseX.
+SynopsX is a lightweight framework for publishing and disseminating XML corpora. It is a web application built entirely in XQuery, centered on BaseX, a native XML database.
 
 ---
 
