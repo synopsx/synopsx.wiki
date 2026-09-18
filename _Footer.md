@@ -1,1 +1,1 @@
-SynospX Documentation
+SynospX v3.0 – Documentation
